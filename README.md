@@ -5,12 +5,7 @@
   </picture>
 </p>
 
-<p align="center">
-  <img src="docs/screenshots/home.png" alt="Home screen with a Nokia 3510i connected" width="150">
-  <img src="docs/screenshots/logo.png" alt="Logo editor with a 96×65 startup logo" width="150">
-  <img src="docs/screenshots/ringtone.png" alt="Ringtone editor in Piano Roll mode" width="150">
-  <img src="docs/screenshots/files.png" alt="File manager" width="150">
-</p>
+
 
 <p align="center"><b>A portable utility based on "Gammu" (Gammu All Mobile Management Utilities)<br>for tinkering with old Nokia phones on the go!</b></p>
 
